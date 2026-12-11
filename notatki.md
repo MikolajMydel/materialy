@@ -57,62 +57,6 @@ czasem kosztowna realokacja. `†`: gdy masz już iterator wskazujący miejsce.
 | `flat_set` / `flat_map` | O(log n) | O(n) | O(n) | O(n) | posortowana |
 :::
 
-## Mocne i słabe strony
-
-Złożoność to nie wszystko. Ta tabela ocenia, jak kontener zachowuje się **w praktyce**
-(★★★ świetnie, ★☆☆ słabo, „—” nie dotyczy). Posortuj po kolumnie, która jest dla Ciebie ważna.
-
-### Sekwencyjne
-
-::: sortable
-| Kontener | Szybkość iteracji | Mały narzut pamięci | Stabilne iteratory | Operacje na początku | Wstawianie w środku |
-|---|---|---|---|---|---|
-| `array` | ★★★ | ★★★ | ★★★ | — | — |
-| `vector` | ★★★ | ★★☆ | ★☆☆ | ★☆☆ | ★☆☆ |
-| `deque` | ★★☆ | ★★☆ | ★★☆ | ★★★ | ★☆☆ |
-| `list` | ★☆☆ | ★☆☆ | ★★★ | ★★★ | ★★★ |
-| `forward_list` | ★☆☆ | ★★☆ | ★★★ | ★★★ | ★★★ |
-:::
-
-### Asocjacyjne uporządkowane
-
-::: sortable
-| Kontener | Szybkość iteracji | Mały narzut pamięci | Stabilne iteratory | Wstawianie | Szukanie | Zapytania zakresowe |
-|---|---|---|---|---|---|---|
-| `map` / `set` | ★☆☆ | ★☆☆ | ★★★ | ★★☆ | ★★☆ | ★★★ |
-| `multimap` / `multiset` | ★☆☆ | ★☆☆ | ★★★ | ★★☆ | ★★☆ | ★★★ |
-| `flat_map` / `flat_set` | ★★★ | ★★★ | ★☆☆ | ★☆☆ | ★★☆ | ★★★ |
-:::
-
-### Nieuporządkowane
-
-::: sortable
-| Kontener | Szybkość iteracji | Mały narzut pamięci | Stabilne iteratory | Wstawianie | Szukanie | Zapytania zakresowe |
-|---|---|---|---|---|---|---|
-| `unordered_map` / `unordered_set` | ★☆☆ | ★☆☆ | ★★☆ | ★★★ | ★★★ | — |
-| `unordered_multimap` / `unordered_multiset` | ★☆☆ | ★☆☆ | ★★☆ | ★★★ | ★★★ | — |
-:::
-
-**Szybkość iteracji** zależy od tego, czy elementy leżą obok siebie. Procesor nie czyta pojedynczych
-bajtów, tylko całe linie pamięci podręcznej (zwykle 64 B) i zgaduje, co przeczytasz za chwilę.
-Przy pamięci ciągłej zgaduje dobrze; przy węzłach rozrzuconych po stercie prawie nigdy.
-
-## Kiedy iteratory przestają być ważne
-
-Unieważniony iterator, wskaźnik albo referencja to najczęstsze źródło niezdefiniowanego zachowania
-przy pracy z kontenerami. Program często „działa”, dopóki dane są małe.
-
-::: sortable
-| Kontener | Po wstawieniu | Po usunięciu |
-|---|---|---|
-| `vector` | wszystkie, jeśli była realokacja; inaczej od miejsca wstawienia | od miejsca usunięcia do końca |
-| `deque` | na końcach: wszystkie iteratory, **referencje zostają**; w środku: wszystko | na końcach: tylko usunięte (i `end()`); w środku: wszystko |
-| `list` / `forward_list` | żadne | tylko usunięte |
-| `map` / `set` | żadne | tylko usunięte |
-| `unordered_map` / `unordered_set` | wszystkie iteratory przy *rehash*, **referencje zostają** | tylko usunięte |
-| `flat_map` / `flat_set` | wszystkie | wszystkie |
-:::
-
 ## Jak wybrać
 
 Zacznij od **START** i odpowiadaj na pytania w rombach. Schemat jest duży: **przeciągaj go myszą**,
