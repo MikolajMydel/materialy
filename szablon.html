@@ -26,7 +26,7 @@ $highlighting-css$
   --tint-bad: #fbe6e1;
   --good: #2b8a3e;
   --bad: #c92a2a;
-  --measure: 68ch;
+  --measure: 48rem;
   --sans: "Bricolage Grotesque", system-ui, sans-serif;
   --serif: "Atkinson Hyperlegible Next", system-ui, sans-serif;
   --mono: "JetBrains Mono", ui-monospace, Menlo, monospace;
@@ -54,7 +54,8 @@ $highlighting-css$
 }
 
 * { box-sizing: border-box; }
-html { scroll-behavior: smooth; scroll-padding-top: 2rem; }
+html { scroll-behavior: smooth; scroll-padding-top: 2rem; font-size: 125%; }
+@media (max-width: 700px) { html { font-size: 106.25%; } }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 body {
   margin: 0; background: var(--paper); color: var(--ink);
@@ -70,7 +71,7 @@ body {
 }
 
 /* ---------- układ ---------- */
-.layout { max-width: calc(var(--measure) + 20rem); margin: 0 auto; padding: 0 1.25rem 7rem; }
+.layout { max-width: calc(var(--measure) + 18rem); margin: 0 auto; padding: 0 1.5rem 7rem; }
 main { max-width: var(--measure); margin: 0 auto; }
 
 /* ---------- nagłówek ---------- */
@@ -110,8 +111,8 @@ main { max-width: var(--measure); margin: 0 auto; }
 #TOC a:hover { color: var(--cool); }
 #TOC a.active { color: var(--cool); font-weight: 700; }
 
-@media (min-width: 1150px) {
-  .layout { display: grid; grid-template-columns: 16rem 1fr; grid-template-rows: auto 1fr; column-gap: 4rem; }
+@media (min-width: 1360px) {
+  .layout { display: grid; grid-template-columns: 14rem minmax(0, 1fr); grid-template-rows: auto 1fr; column-gap: 3rem; }
   .hero { grid-column: 2; margin: 0; }
   #TOC {
     grid-column: 1; grid-row: 1 / span 2; position: sticky; top: 2.5rem; align-self: start;
