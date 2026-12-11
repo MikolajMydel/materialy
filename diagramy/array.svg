@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 230">
+  <rect x="20" y="16" width="640" height="200" rx="14" class="dg-frame"/>
+  <text x="40" y="44" class="dg-m">stos (ramka funkcji)</text>
+  <rect x="40" y="80" width="150" height="54" rx="8" class="dg-c"/>
+  <text x="115" y="107" class="dg-t" text-anchor="middle" dominant-baseline="central">int licznik</text>
+  <rect x="210" y="62" width="430" height="110" rx="12" class="dg-boxk"/>
+  <text x="226" y="86" class="dg-tk">std::array&lt;int, 4&gt;</text>
+  <rect x="226" y="102" width="94" height="54" rx="8" class="dg-h"/>
+  <rect x="328" y="102" width="94" height="54" rx="8" class="dg-h"/>
+  <rect x="430" y="102" width="94" height="54" rx="8" class="dg-h"/>
+  <rect x="532" y="102" width="94" height="54" rx="8" class="dg-h"/>
+  <g class="dg-tw" text-anchor="middle" dominant-baseline="central">
+    <text x="273" y="129">0</text><text x="375" y="129">1</text><text x="477" y="129">4</text><text x="579" y="129">9</text>
+  </g>
+  <text x="40" y="198" class="dg-m">elementy leżą w samym obiekcie, bez wskaźnika na stertę, bez alokacji</text>
+</svg>

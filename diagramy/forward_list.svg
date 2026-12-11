@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 170">
+  <rect x="30" y="50" width="120" height="60" rx="10" class="dg-frame"/>
+  <text x="90" y="80" class="dg-tk" text-anchor="middle" dominant-baseline="central">before_begin</text>
+  <rect x="200" y="50" width="70" height="60" rx="8" class="dg-h"/>
+  <rect x="270" y="50" width="50" height="60" rx="8" class="dg-c"/>
+  <rect x="370" y="50" width="70" height="60" rx="8" class="dg-h"/>
+  <rect x="440" y="50" width="50" height="60" rx="8" class="dg-c"/>
+  <rect x="540" y="50" width="70" height="60" rx="8" class="dg-h"/>
+  <rect x="610" y="50" width="50" height="60" rx="8" class="dg-c"/>
+  <g class="dg-tw" text-anchor="middle" dominant-baseline="central">
+    <text x="235" y="80">7</text><text x="405" y="80">3</text><text x="575" y="80">9</text>
+  </g>
+  <g class="dg-m" text-anchor="middle" dominant-baseline="central">
+    <text x="295" y="80">next</text><text x="465" y="80">next</text><text x="635" y="80">∅</text>
+  </g>
+  <path d="M150 80H194" class="dg-lk" marker-end="url(#dg-ahk)"/>
+  <path d="M320 80H364" class="dg-lk" marker-end="url(#dg-ahk)"/>
+  <path d="M490 80H534" class="dg-lk" marker-end="url(#dg-ahk)"/>
+  <text x="340" y="30" class="dg-m" text-anchor="middle">insert_after(it) wstawia za węzłem, bo przed się nie da</text>
+  <text x="340" y="148" class="dg-m" text-anchor="middle">jeden wskaźnik na węzeł, więc można iść wyłącznie do przodu</text>
+</svg>

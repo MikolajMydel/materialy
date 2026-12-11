@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 280">
+  <text x="40" y="30" class="dg-tk">hash("Jan") % 4 = 2</text>
+  <text x="250" y="30" class="dg-m">→ od razu wiadomo, który kubełek przeszukać</text>
+  <!-- kubełki -->
+  <rect x="40" y="56" width="60" height="40" rx="8" class="dg-c"/>
+  <rect x="40" y="106" width="60" height="40" rx="8" class="dg-c"/>
+  <rect x="40" y="156" width="60" height="40" rx="8" class="dg-boxk"/>
+  <rect x="40" y="206" width="60" height="40" rx="8" class="dg-c"/>
+  <g class="dg-m" text-anchor="middle" dominant-baseline="central">
+    <text x="70" y="76">[0]</text><text x="70" y="126">[1]</text><text x="70" y="176">[2]</text><text x="70" y="226">[3]</text>
+    <text x="130" y="126">∅</text>
+  </g>
+  <!-- łańcuchy -->
+  <path d="M100 76H134" class="dg-l" marker-end="url(#dg-ah)"/>
+  <path d="M100 176H134" class="dg-l" marker-end="url(#dg-ah)"/>
+  <path d="M100 226H134" class="dg-l" marker-end="url(#dg-ah)"/>
+  <path d="M290 176H324" class="dg-l" marker-end="url(#dg-ah)"/>
+  <rect x="140" y="58" width="150" height="36" rx="18" class="dg-h"/>
+  <rect x="140" y="158" width="150" height="36" rx="18" class="dg-h"/>
+  <rect x="330" y="158" width="150" height="36" rx="18" class="dg-k"/>
+  <rect x="140" y="208" width="150" height="36" rx="18" class="dg-h"/>
+  <g class="dg-tw" text-anchor="middle" dominant-baseline="central">
+    <text x="215" y="76">"Ola" · 4</text>
+    <text x="215" y="176">"Ala" · 5</text>
+    <text x="405" y="176">"Jan" · 3</text>
+    <text x="215" y="226">"Ewa" · 2</text>
+  </g>
+  <text x="496" y="172" class="dg-mh">kolizja:</text>
+  <text x="496" y="190" class="dg-m">ten sam kubełek → lista</text>
+  <text x="340" y="270" class="dg-m" text-anchor="middle">gdy elementów jest więcej niż kubełków, następuje rehash: więcej kubełków, wszystko przeliczone od nowa</text>
+</svg>

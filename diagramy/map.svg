@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 310">
+  <g class="dg-l">
+    <path d="M340 50L200 130"/><path d="M340 50L480 130"/>
+    <path d="M200 130L130 210"/><path d="M200 130L270 210"/>
+    <path d="M480 130L410 210"/><path d="M480 130L550 210"/>
+  </g>
+  <circle cx="340" cy="50" r="26" class="dg-inv"/>
+  <circle cx="200" cy="130" r="26" class="dg-h"/>
+  <circle cx="480" cy="130" r="26" class="dg-h"/>
+  <circle cx="130" cy="210" r="26" class="dg-inv"/>
+  <circle cx="270" cy="210" r="26" class="dg-inv"/>
+  <circle cx="410" cy="210" r="26" class="dg-inv"/>
+  <circle cx="550" cy="210" r="26" class="dg-inv"/>
+  <g text-anchor="middle" dominant-baseline="central">
+    <text x="340" y="50" class="dg-tinv">40</text>
+    <text x="200" y="130" class="dg-tw">20</text><text x="480" y="130" class="dg-tw">60</text>
+    <text x="130" y="210" class="dg-tinv">10</text><text x="270" y="210" class="dg-tinv">30</text>
+    <text x="410" y="210" class="dg-tinv">50</text><text x="550" y="210" class="dg-tinv">70</text>
+  </g>
+  <text x="560" y="44" class="dg-m">węzły „czarne”</text>
+  <circle cx="548" cy="40" r="6" class="dg-inv"/>
+  <text x="560" y="68" class="dg-m">węzły „czerwone”</text>
+  <circle cx="548" cy="64" r="6" class="dg-h"/>
+  <path d="M100 272H580" class="dg-lk" marker-end="url(#dg-ahk)"/>
+  <text x="340" y="262" class="dg-tk" text-anchor="middle">iteracja: 10 → 20 → 30 → 40 → 50 → 60 → 70</text>
+  <text x="340" y="298" class="dg-m" text-anchor="middle">mniejsze klucze w lewo, większe w prawo · wysokość zawsze ~log n</text>
+</svg>

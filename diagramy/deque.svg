@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 280">
+  <text x="40" y="30" class="dg-m">mapa bloków (tablica wskaźników)</text>
+  <rect x="40" y="44" width="52" height="40" rx="8" class="dg-c"/>
+  <rect x="100" y="44" width="52" height="40" rx="8" class="dg-c"/>
+  <rect x="160" y="44" width="52" height="40" rx="8" class="dg-c"/>
+  <rect x="220" y="44" width="52" height="40" rx="8" class="dg-c"/>
+  <rect x="280" y="44" width="52" height="40" rx="8" class="dg-c"/>
+  <rect x="340" y="44" width="52" height="40" rx="8" class="dg-c"/>
+  <circle cx="126" cy="64" r="5" class="dg-k"/>
+  <circle cx="186" cy="64" r="5" class="dg-k"/>
+  <circle cx="246" cy="64" r="5" class="dg-k"/>
+  <circle cx="306" cy="64" r="5" class="dg-k"/>
+  <text x="416" y="69" class="dg-m">miejsce na nowe bloki</text>
+  <!-- strzałki do bloków -->
+  <path d="M126 70C126 110 104 110 104 144" class="dg-lk" marker-end="url(#dg-ahk)"/>
+  <path d="M186 70C186 130 264 130 264 184" class="dg-lk" marker-end="url(#dg-ahk)"/>
+  <path d="M246 70C246 110 424 100 424 134" class="dg-lk" marker-end="url(#dg-ahk)"/>
+  <path d="M306 70C306 130 584 120 584 174" class="dg-lk" marker-end="url(#dg-ahk)"/>
+  <!-- bloki -->
+  <rect x="34" y="146" width="140" height="52" rx="10" class="dg-box"/>
+  <rect x="40" y="152" width="40" height="40" rx="6" class="dg-c"/>
+  <rect x="84" y="152" width="40" height="40" rx="6" class="dg-h"/>
+  <rect x="128" y="152" width="40" height="40" rx="6" class="dg-h"/>
+  <rect x="194" y="186" width="140" height="52" rx="10" class="dg-box"/>
+  <rect x="200" y="192" width="40" height="40" rx="6" class="dg-h"/>
+  <rect x="244" y="192" width="40" height="40" rx="6" class="dg-h"/>
+  <rect x="288" y="192" width="40" height="40" rx="6" class="dg-h"/>
+  <rect x="354" y="136" width="140" height="52" rx="10" class="dg-box"/>
+  <rect x="360" y="142" width="40" height="40" rx="6" class="dg-h"/>
+  <rect x="404" y="142" width="40" height="40" rx="6" class="dg-h"/>
+  <rect x="448" y="142" width="40" height="40" rx="6" class="dg-h"/>
+  <rect x="514" y="176" width="140" height="52" rx="10" class="dg-box"/>
+  <rect x="520" y="182" width="40" height="40" rx="6" class="dg-h"/>
+  <rect x="564" y="182" width="40" height="40" rx="6" class="dg-c"/>
+  <rect x="608" y="182" width="40" height="40" rx="6" class="dg-c"/>
+  <g class="dg-tw" text-anchor="middle" dominant-baseline="central">
+    <text x="104" y="172">1</text><text x="148" y="172">2</text>
+    <text x="220" y="212">3</text><text x="264" y="212">4</text><text x="308" y="212">5</text>
+    <text x="380" y="162">6</text><text x="424" y="162">7</text><text x="468" y="162">8</text>
+    <text x="540" y="202">9</text>
+  </g>
+  <text x="60" y="222" class="dg-mh" text-anchor="middle">push_front</text>
+  <text x="586" y="252" class="dg-mh" text-anchor="middle">push_back</text>
+  <text x="340" y="270" class="dg-m" text-anchor="middle">bloki rozrzucone po pamięci, dokładanie na końcach nie przesuwa elementów</text>
+</svg>
