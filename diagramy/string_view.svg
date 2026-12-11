@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 250">
+<text x="40" y="30" class="dg-m">std::string s: właściciel znaków</text>
+<rect x="40" y="44" width="36" height="44" rx="6" class="dg-h"/>
+<text x="58" y="66" class="dg-tw" text-anchor="middle" dominant-baseline="central">k</text>
+<rect x="80" y="44" width="36" height="44" rx="6" class="dg-h"/>
+<text x="98" y="66" class="dg-tw" text-anchor="middle" dominant-baseline="central">r</text>
+<rect x="120" y="44" width="36" height="44" rx="6" class="dg-h"/>
+<text x="138" y="66" class="dg-tw" text-anchor="middle" dominant-baseline="central">a</text>
+<rect x="160" y="44" width="36" height="44" rx="6" class="dg-h"/>
+<text x="178" y="66" class="dg-tw" text-anchor="middle" dominant-baseline="central">k</text>
+<rect x="200" y="44" width="36" height="44" rx="6" class="dg-h"/>
+<text x="218" y="66" class="dg-tw" text-anchor="middle" dominant-baseline="central">o</text>
+<rect x="240" y="44" width="36" height="44" rx="6" class="dg-h"/>
+<text x="258" y="66" class="dg-tw" text-anchor="middle" dominant-baseline="central">w</text>
+<rect x="280" y="44" width="36" height="44" rx="6" class="dg-c"/>
+<text x="298" y="66" class="dg-t" text-anchor="middle" dominant-baseline="central">:</text>
+<rect x="320" y="44" width="36" height="44" rx="6" class="dg-c"/>
+<text x="338" y="66" class="dg-t" text-anchor="middle" dominant-baseline="central">a</text>
+<rect x="360" y="44" width="36" height="44" rx="6" class="dg-c"/>
+<text x="378" y="66" class="dg-t" text-anchor="middle" dominant-baseline="central">g</text>
+<rect x="400" y="44" width="36" height="44" rx="6" class="dg-c"/>
+<text x="418" y="66" class="dg-t" text-anchor="middle" dominant-baseline="central">h</text>
+<rect x="440" y="44" width="36" height="44" rx="6" class="dg-c"/>
+<text x="458" y="66" class="dg-t" text-anchor="middle" dominant-baseline="central">:</text>
+<rect x="480" y="44" width="36" height="44" rx="6" class="dg-c"/>
+<text x="498" y="66" class="dg-t" text-anchor="middle" dominant-baseline="central">2</text>
+<rect x="520" y="44" width="36" height="44" rx="6" class="dg-c"/>
+<text x="538" y="66" class="dg-t" text-anchor="middle" dominant-baseline="central">0</text>
+<rect x="560" y="44" width="36" height="44" rx="6" class="dg-c"/>
+<text x="578" y="66" class="dg-t" text-anchor="middle" dominant-baseline="central">2</text>
+<rect x="600" y="44" width="36" height="44" rx="6" class="dg-c"/>
+<text x="618" y="66" class="dg-t" text-anchor="middle" dominant-baseline="central">6</text>
+<path d="M40 100v8H636v-8" class="dg-lk"/>
+<text x="338" y="128" class="dg-tk" text-anchor="middle">string_view sv = s;   → { data, size = 15 }</text>
+<path d="M40 146v8H276v-8" class="dg-lk"/>
+<text x="40" y="174" class="dg-tk">sv.substr(0, 6)   → { data, size = 6 }</text>
+<text x="340" y="214" class="dg-m" text-anchor="middle">widok to tylko wskaźnik i długość, znaki leżą w s i nigdzie nie są kopiowane</text>
+<text x="340" y="236" class="dg-m" text-anchor="middle">std::span&lt;T&gt; działa tak samo, tylko dla dowolnych elementów (vector, array, T[])</text>
+</svg>

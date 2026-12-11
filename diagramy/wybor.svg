@@ -1,0 +1,197 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1908 2128" width="1908" height="2128">
+<g transform="translate(64 64)">
+<rect x="110" y="20" width="140" height="44" rx="22" class="dg-inv"/>
+<text x="180" y="42.0" class="dg-tinv" text-anchor="middle" dominant-baseline="central">START</text>
+<path d="M180 64L180 98.0" class="dg-l" marker-end="url(#dg-ah)"/>
+<path d="M180 102.0L285.0 150L180 198.0L75.0 150Z" class="dg-box"/>
+<text x="180" y="141.0" class="dg-q" text-anchor="middle" dominant-baseline="central">Interesuje Cię tylko</text>
+<text x="180" y="159.0" class="dg-q" text-anchor="middle" dominant-baseline="central">„następny” element?</text>
+<path d="M500 102.0L605.0 150L500 198.0L395.0 150Z" class="dg-box"/>
+<text x="500" y="141.0" class="dg-q" text-anchor="middle" dominant-baseline="central">Ostatnio dodany?</text>
+<text x="500" y="159.0" class="dg-q" text-anchor="middle" dominant-baseline="central">(LIFO)</text>
+<path d="M820 102.0L925.0 150L820 198.0L715.0 150Z" class="dg-box"/>
+<text x="820" y="141.0" class="dg-q" text-anchor="middle" dominant-baseline="central">Najdawniej dodany?</text>
+<text x="820" y="159.0" class="dg-q" text-anchor="middle" dominant-baseline="central">(FIFO)</text>
+<path d="M285.0 150L391.0 150" class="dg-lk" marker-end="url(#dg-ahk)"/>
+<text x="300" y="140" class="dg-mh">tak</text>
+<path d="M605.0 150L711.0 150" class="dg-l" marker-end="url(#dg-ah)"/>
+<text x="620" y="140" class="dg-m">nie</text>
+<path d="M500 198.0L500 244.0" class="dg-lk" marker-end="url(#dg-ahk)"/>
+<text x="510" y="230" class="dg-mh">tak</text>
+<rect x="415.0" y="248.0" width="170" height="44" rx="22.0" class="dg-h"/>
+<text x="500" y="270.0" class="dg-tw" text-anchor="middle" dominant-baseline="central">stack</text>
+<path d="M820 198.0L820 244.0" class="dg-lk" marker-end="url(#dg-ahk)"/>
+<text x="830" y="230" class="dg-mh">tak</text>
+<rect x="735.0" y="248.0" width="170" height="44" rx="22.0" class="dg-h"/>
+<text x="820" y="270.0" class="dg-tw" text-anchor="middle" dominant-baseline="central">queue</text>
+<path d="M925.0 150L1006 150" class="dg-l" marker-end="url(#dg-ah)"/>
+<text x="940" y="140" class="dg-m">nie</text>
+<rect x="1010.0" y="128.0" width="180" height="44" rx="22.0" class="dg-h"/>
+<text x="1100" y="150.0" class="dg-tw" text-anchor="middle" dominant-baseline="central">priority_queue</text>
+<text x="1100" y="196" class="dg-m" text-anchor="middle">najwyższy priorytet</text>
+<text x="1100" y="214" class="dg-m" text-anchor="middle">według komparatora</text>
+<path d="M180 198.0L180 348.0" class="dg-l" marker-end="url(#dg-ah)"/>
+<text x="190" y="300" class="dg-m">nie</text>
+<path d="M180 352.0L285.0 400L180 448.0L75.0 400Z" class="dg-box"/>
+<text x="180" y="391.0" class="dg-q" text-anchor="middle" dominant-baseline="central">Szukasz elementów</text>
+<text x="180" y="409.0" class="dg-q" text-anchor="middle" dominant-baseline="central">po kluczu?</text>
+<text x="80" y="470" class="dg-mh" text-anchor="middle">SEKWENCYJNE</text>
+<path d="M180 448.0L180 528.0" class="dg-l" marker-end="url(#dg-ah)"/>
+<text x="190" y="466" class="dg-m">nie</text>
+<path d="M180 532.0L285.0 580L180 628.0L75.0 580Z" class="dg-box"/>
+<text x="180" y="571.0" class="dg-q" text-anchor="middle" dominant-baseline="central">Rozmiar stały, znany</text>
+<text x="180" y="589.0" class="dg-q" text-anchor="middle" dominant-baseline="central">przy kompilacji?</text>
+<path d="M285.0 580L351.0 580" class="dg-lk" marker-end="url(#dg-ahk)"/>
+<text x="296" y="570" class="dg-mh">tak</text>
+<rect x="355.0" y="558.0" width="170" height="44" rx="22.0" class="dg-h"/>
+<text x="440" y="580.0" class="dg-tw" text-anchor="middle" dominant-baseline="central">array</text>
+<path d="M180 628.0L180 688.0" class="dg-l" marker-end="url(#dg-ah)"/>
+<text x="190" y="660" class="dg-m">nie</text>
+<path d="M180 692.0L285.0 740L180 788.0L75.0 740Z" class="dg-box"/>
+<text x="180" y="722.0" class="dg-q" text-anchor="middle" dominant-baseline="central">Często wstawiasz</text>
+<text x="180" y="740.0" class="dg-q" text-anchor="middle" dominant-baseline="central">lub usuwasz</text>
+<text x="180" y="758.0" class="dg-q" text-anchor="middle" dominant-baseline="central">na początku?</text>
+<path d="M285.0 740L351.0 740" class="dg-lk" marker-end="url(#dg-ahk)"/>
+<text x="296" y="730" class="dg-mh">tak</text>
+<rect x="355.0" y="718.0" width="170" height="44" rx="22.0" class="dg-h"/>
+<text x="440" y="740.0" class="dg-tw" text-anchor="middle" dominant-baseline="central">deque</text>
+<path d="M180 788.0L180 848.0" class="dg-l" marker-end="url(#dg-ah)"/>
+<text x="190" y="820" class="dg-m">nie</text>
+<path d="M180 852.0L285.0 900L180 948.0L75.0 900Z" class="dg-box"/>
+<text x="180" y="882.0" class="dg-q" text-anchor="middle" dominant-baseline="central">Często wstawiasz</text>
+<text x="180" y="900.0" class="dg-q" text-anchor="middle" dominant-baseline="central">lub usuwasz</text>
+<text x="180" y="918.0" class="dg-q" text-anchor="middle" dominant-baseline="central">w środku?</text>
+<path d="M285.0 900L331.0 900" class="dg-lk" marker-end="url(#dg-ahk)"/>
+<text x="296" y="890" class="dg-mh">tak</text>
+<path d="M440 852.0L545.0 900L440 948.0L335.0 900Z" class="dg-box"/>
+<text x="440" y="891.0" class="dg-q" text-anchor="middle" dominant-baseline="central">Iteratory muszą</text>
+<text x="440" y="909.0" class="dg-q" text-anchor="middle" dominant-baseline="central">przetrwać? splice?</text>
+<path d="M440 948.0L440 1008.0" class="dg-lk" marker-end="url(#dg-ahk)"/>
+<text x="450" y="980" class="dg-mh">tak</text>
+<path d="M440 1012.0L545.0 1060L440 1108.0L335.0 1060Z" class="dg-box"/>
+<text x="440" y="1051.0" class="dg-q" text-anchor="middle" dominant-baseline="central">Wystarczy przejście</text>
+<text x="440" y="1069.0" class="dg-q" text-anchor="middle" dominant-baseline="central">tylko w przód?</text>
+<path d="M545.0 1060L611 1060" class="dg-lk" marker-end="url(#dg-ahk)"/>
+<text x="560" y="1050" class="dg-mh">tak</text>
+<rect x="615.0" y="1038.0" width="150" height="44" rx="22.0" class="dg-h"/>
+<text x="690" y="1060.0" class="dg-tw" text-anchor="middle" dominant-baseline="central">forward_list</text>
+<path d="M440 1108.0L440 1164.0" class="dg-l" marker-end="url(#dg-ah)"/>
+<text x="450" y="1140" class="dg-m">nie</text>
+<rect x="355.0" y="1168.0" width="170" height="44" rx="22.0" class="dg-h"/>
+<text x="440" y="1190.0" class="dg-tw" text-anchor="middle" dominant-baseline="central">list</text>
+<path d="M545.0 900L800 900L800 1320L294 1320" class="dg-l" marker-end="url(#dg-ah)"/>
+<text x="560" y="890" class="dg-m">nie</text>
+<text x="810" y="1180" class="dg-m" text-anchor="start">vector i tak</text>
+<text x="810" y="1198" class="dg-m" text-anchor="start">bywa szybszy</text>
+<path d="M180 948.0L180 1294.0" class="dg-l" marker-end="url(#dg-ah)"/>
+<text x="190" y="980" class="dg-m">nie</text>
+<rect x="70.0" y="1298.0" width="220" height="44" rx="22.0" class="dg-k"/>
+<text x="180" y="1320.0" class="dg-tw" text-anchor="middle" dominant-baseline="central">vector (domyślnie)</text>
+<text x="940" y="330" class="dg-mh" text-anchor="middle">ASOCJACYJNE</text>
+<path d="M285.0 400L831.0 400" class="dg-lk" marker-end="url(#dg-ahk)"/>
+<text x="300" y="390" class="dg-mh">tak</text>
+<path d="M940 352.0L1045.0 400L940 448.0L835.0 400Z" class="dg-box"/>
+<text x="940" y="391.0" class="dg-q" text-anchor="middle" dominant-baseline="central">Potrzebna kolejność</text>
+<text x="940" y="409.0" class="dg-q" text-anchor="middle" dominant-baseline="central">kluczy lub zakresy?</text>
+<path d="M1045.0 400L1380 400L1380 538.0" class="dg-l" marker-end="url(#dg-ah)"/>
+<text x="1057.0" y="390" class="dg-m">nie</text>
+<text x="1394" y="528.0" class="dg-mh">rodzina unordered_…</text>
+<path d="M1380 542.0L1485.0 590L1380 638.0L1275.0 590Z" class="dg-box"/>
+<text x="1380" y="581.0" class="dg-q" text-anchor="middle" dominant-baseline="central">Klucze mogą</text>
+<text x="1380" y="599.0" class="dg-q" text-anchor="middle" dominant-baseline="central">się powtarzać?</text>
+<path d="M1275.0 590L1195 590L1195 688.0" class="dg-l" marker-end="url(#dg-ah)"/>
+<text x="1203" y="614" class="dg-m">nie</text>
+<path d="M1195 692.0L1300.0 740L1195 788.0L1090.0 740Z" class="dg-box"/>
+<text x="1195" y="731.0" class="dg-q" text-anchor="middle" dominant-baseline="central">Do klucza przypisana</text>
+<text x="1195" y="749.0" class="dg-q" text-anchor="middle" dominant-baseline="central">jest wartość?</text>
+<path d="M1142.5 764.0L1105 844.0" class="dg-lk" marker-end="url(#dg-ahk)"/>
+<text x="1075" y="820" class="dg-mh">tak</text>
+<rect x="1020.0" y="848.0" width="170" height="44" rx="22.0" class="dg-h"/>
+<text x="1105" y="870.0" class="dg-tw" text-anchor="middle" dominant-baseline="central">unordered_map</text>
+<path d="M1247.5 764.0L1285 844.0" class="dg-l" marker-end="url(#dg-ah)"/>
+<text x="1295" y="820" class="dg-m">nie</text>
+<rect x="1200.0" y="848.0" width="170" height="44" rx="22.0" class="dg-h"/>
+<text x="1285" y="870.0" class="dg-tw" text-anchor="middle" dominant-baseline="central">unordered_set</text>
+<path d="M1485.0 590L1565 590L1565 688.0" class="dg-lk" marker-end="url(#dg-ahk)"/>
+<text x="1573" y="614" class="dg-mh">tak</text>
+<path d="M1565 692.0L1670.0 740L1565 788.0L1460.0 740Z" class="dg-box"/>
+<text x="1565" y="731.0" class="dg-q" text-anchor="middle" dominant-baseline="central">Do klucza przypisana</text>
+<text x="1565" y="749.0" class="dg-q" text-anchor="middle" dominant-baseline="central">jest wartość?</text>
+<path d="M1512.5 764.0L1475 844.0" class="dg-lk" marker-end="url(#dg-ahk)"/>
+<text x="1445" y="820" class="dg-mh">tak</text>
+<rect x="1390.0" y="848.0" width="170" height="44" rx="22.0" class="dg-h"/>
+<text x="1475" y="870.0" class="dg-tw" text-anchor="middle" dominant-baseline="central">unordered_multimap</text>
+<path d="M1617.5 764.0L1655 844.0" class="dg-l" marker-end="url(#dg-ah)"/>
+<text x="1665" y="820" class="dg-m">nie</text>
+<rect x="1570.0" y="848.0" width="170" height="44" rx="22.0" class="dg-h"/>
+<text x="1655" y="870.0" class="dg-tw" text-anchor="middle" dominant-baseline="central">unordered_multiset</text>
+<path d="M940 448.0L940 958.0" class="dg-lk" marker-end="url(#dg-ahk)"/>
+<text x="950" y="700" class="dg-mh">tak</text>
+<path d="M940 962.0L1045.0 1010L940 1058.0L835.0 1010Z" class="dg-box"/>
+<text x="940" y="1001.0" class="dg-q" text-anchor="middle" dominant-baseline="central">Głównie odczyt,</text>
+<text x="940" y="1019.0" class="dg-q" text-anchor="middle" dominant-baseline="central">rzadkie zmiany?</text>
+<path d="M1045.0 1010L1380 1010L1380 1108.0" class="dg-lk" marker-end="url(#dg-ahk)"/>
+<text x="1057.0" y="1000" class="dg-mh">tak</text>
+<text x="1394" y="1098.0" class="dg-mh">rodzina flat_… · C++23</text>
+<path d="M1380 1112.0L1485.0 1160L1380 1208.0L1275.0 1160Z" class="dg-box"/>
+<text x="1380" y="1151.0" class="dg-q" text-anchor="middle" dominant-baseline="central">Klucze mogą</text>
+<text x="1380" y="1169.0" class="dg-q" text-anchor="middle" dominant-baseline="central">się powtarzać?</text>
+<path d="M1275.0 1160L1195 1160L1195 1258.0" class="dg-l" marker-end="url(#dg-ah)"/>
+<text x="1203" y="1184" class="dg-m">nie</text>
+<path d="M1195 1262.0L1300.0 1310L1195 1358.0L1090.0 1310Z" class="dg-box"/>
+<text x="1195" y="1301.0" class="dg-q" text-anchor="middle" dominant-baseline="central">Do klucza przypisana</text>
+<text x="1195" y="1319.0" class="dg-q" text-anchor="middle" dominant-baseline="central">jest wartość?</text>
+<path d="M1142.5 1334.0L1105 1414.0" class="dg-lk" marker-end="url(#dg-ahk)"/>
+<text x="1075" y="1390" class="dg-mh">tak</text>
+<rect x="1020.0" y="1418.0" width="170" height="44" rx="22.0" class="dg-h"/>
+<text x="1105" y="1440.0" class="dg-tw" text-anchor="middle" dominant-baseline="central">flat_map</text>
+<path d="M1247.5 1334.0L1285 1414.0" class="dg-l" marker-end="url(#dg-ah)"/>
+<text x="1295" y="1390" class="dg-m">nie</text>
+<rect x="1200.0" y="1418.0" width="170" height="44" rx="22.0" class="dg-h"/>
+<text x="1285" y="1440.0" class="dg-tw" text-anchor="middle" dominant-baseline="central">flat_set</text>
+<path d="M1485.0 1160L1565 1160L1565 1258.0" class="dg-lk" marker-end="url(#dg-ahk)"/>
+<text x="1573" y="1184" class="dg-mh">tak</text>
+<path d="M1565 1262.0L1670.0 1310L1565 1358.0L1460.0 1310Z" class="dg-box"/>
+<text x="1565" y="1301.0" class="dg-q" text-anchor="middle" dominant-baseline="central">Do klucza przypisana</text>
+<text x="1565" y="1319.0" class="dg-q" text-anchor="middle" dominant-baseline="central">jest wartość?</text>
+<path d="M1512.5 1334.0L1475 1414.0" class="dg-lk" marker-end="url(#dg-ahk)"/>
+<text x="1445" y="1390" class="dg-mh">tak</text>
+<rect x="1390.0" y="1418.0" width="170" height="44" rx="22.0" class="dg-h"/>
+<text x="1475" y="1440.0" class="dg-tw" text-anchor="middle" dominant-baseline="central">flat_multimap</text>
+<path d="M1617.5 1334.0L1655 1414.0" class="dg-l" marker-end="url(#dg-ah)"/>
+<text x="1665" y="1390" class="dg-m">nie</text>
+<rect x="1570.0" y="1418.0" width="170" height="44" rx="22.0" class="dg-h"/>
+<text x="1655" y="1440.0" class="dg-tw" text-anchor="middle" dominant-baseline="central">flat_multiset</text>
+<path d="M940 1058.0L940 1660L1271.0 1660" class="dg-l" marker-end="url(#dg-ah)"/>
+<text x="950" y="1300" class="dg-m">nie</text>
+<text x="1394" y="1598.0" class="dg-mh">rodzina drzewo (bez prefiksu)</text>
+<path d="M1380 1612.0L1485.0 1660L1380 1708.0L1275.0 1660Z" class="dg-box"/>
+<text x="1380" y="1651.0" class="dg-q" text-anchor="middle" dominant-baseline="central">Klucze mogą</text>
+<text x="1380" y="1669.0" class="dg-q" text-anchor="middle" dominant-baseline="central">się powtarzać?</text>
+<path d="M1275.0 1660L1195 1660L1195 1758.0" class="dg-l" marker-end="url(#dg-ah)"/>
+<text x="1203" y="1684" class="dg-m">nie</text>
+<path d="M1195 1762.0L1300.0 1810L1195 1858.0L1090.0 1810Z" class="dg-box"/>
+<text x="1195" y="1801.0" class="dg-q" text-anchor="middle" dominant-baseline="central">Do klucza przypisana</text>
+<text x="1195" y="1819.0" class="dg-q" text-anchor="middle" dominant-baseline="central">jest wartość?</text>
+<path d="M1142.5 1834.0L1105 1914.0" class="dg-lk" marker-end="url(#dg-ahk)"/>
+<text x="1075" y="1890" class="dg-mh">tak</text>
+<rect x="1020.0" y="1918.0" width="170" height="44" rx="22.0" class="dg-h"/>
+<text x="1105" y="1940.0" class="dg-tw" text-anchor="middle" dominant-baseline="central">map</text>
+<path d="M1247.5 1834.0L1285 1914.0" class="dg-l" marker-end="url(#dg-ah)"/>
+<text x="1295" y="1890" class="dg-m">nie</text>
+<rect x="1200.0" y="1918.0" width="170" height="44" rx="22.0" class="dg-h"/>
+<text x="1285" y="1940.0" class="dg-tw" text-anchor="middle" dominant-baseline="central">set</text>
+<path d="M1485.0 1660L1565 1660L1565 1758.0" class="dg-lk" marker-end="url(#dg-ahk)"/>
+<text x="1573" y="1684" class="dg-mh">tak</text>
+<path d="M1565 1762.0L1670.0 1810L1565 1858.0L1460.0 1810Z" class="dg-box"/>
+<text x="1565" y="1801.0" class="dg-q" text-anchor="middle" dominant-baseline="central">Do klucza przypisana</text>
+<text x="1565" y="1819.0" class="dg-q" text-anchor="middle" dominant-baseline="central">jest wartość?</text>
+<path d="M1512.5 1834.0L1475 1914.0" class="dg-lk" marker-end="url(#dg-ahk)"/>
+<text x="1445" y="1890" class="dg-mh">tak</text>
+<rect x="1390.0" y="1918.0" width="170" height="44" rx="22.0" class="dg-h"/>
+<text x="1475" y="1940.0" class="dg-tw" text-anchor="middle" dominant-baseline="central">multimap</text>
+<path d="M1617.5 1834.0L1655 1914.0" class="dg-l" marker-end="url(#dg-ah)"/>
+<text x="1665" y="1890" class="dg-m">nie</text>
+<rect x="1570.0" y="1918.0" width="170" height="44" rx="22.0" class="dg-h"/>
+<text x="1655" y="1940.0" class="dg-tw" text-anchor="middle" dominant-baseline="central">multiset</text>
+</g></svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 200">
+  <g>
+    <rect x="70" y="50" width="45" height="100" rx="8" class="dg-c"/>
+    <rect x="115" y="50" width="70" height="100" class="dg-h"/>
+    <rect x="185" y="50" width="45" height="100" rx="8" class="dg-c"/>
+    <rect x="280" y="50" width="45" height="100" rx="8" class="dg-c"/>
+    <rect x="325" y="50" width="70" height="100" class="dg-h"/>
+    <rect x="395" y="50" width="45" height="100" rx="8" class="dg-c"/>
+    <rect x="490" y="50" width="45" height="100" rx="8" class="dg-c"/>
+    <rect x="535" y="50" width="70" height="100" class="dg-h"/>
+    <rect x="605" y="50" width="45" height="100" rx="8" class="dg-c"/>
+  </g>
+  <g class="dg-m" text-anchor="middle" dominant-baseline="central">
+    <text x="92" y="100">prev</text><text x="207" y="100">next</text>
+    <text x="302" y="100">prev</text><text x="417" y="100">next</text>
+    <text x="512" y="100">prev</text><text x="627" y="100">next</text>
+  </g>
+  <g class="dg-tw" text-anchor="middle" dominant-baseline="central">
+    <text x="150" y="100">7</text><text x="360" y="100">3</text><text x="570" y="100">9</text>
+  </g>
+  <!-- next -->
+  <path d="M220 72H274" class="dg-lk" marker-end="url(#dg-ahk)"/>
+  <path d="M430 72H484" class="dg-lk" marker-end="url(#dg-ahk)"/>
+  <!-- prev -->
+  <path d="M290 128H236" class="dg-l" marker-end="url(#dg-ah)"/>
+  <path d="M500 128H446" class="dg-l" marker-end="url(#dg-ah)"/>
+  <text x="48" y="104" class="dg-m" text-anchor="middle">∅</text>
+  <text x="664" y="104" class="dg-m" text-anchor="middle">∅</text>
+  <text x="340" y="30" class="dg-m" text-anchor="middle">każdy węzeł to osobna alokacja, gdzieś na stercie</text>
+  <text x="340" y="182" class="dg-m" text-anchor="middle">wstawienie lub usunięcie = przepięcie dwóch wskaźników, reszta się nie rusza</text>
+</svg>

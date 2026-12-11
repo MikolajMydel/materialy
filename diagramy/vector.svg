@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 375">
+  <!-- wskaźniki -->
+  <text x="40" y="26" class="dg-tk" text-anchor="middle">begin</text>
+  <text x="387" y="26" class="dg-tk" text-anchor="middle">end</text>
+  <text x="594" y="26" class="dg-tk" text-anchor="middle">end_of_storage</text>
+  <path d="M40 36V82" class="dg-lk" marker-end="url(#dg-ahk)"/>
+  <path d="M387 36V82" class="dg-lk" marker-end="url(#dg-ahk)"/>
+  <path d="M594 36V82" class="dg-lk" marker-end="url(#dg-ahk)"/>
+  <!-- komórki -->
+  <rect x="40" y="90" width="64" height="54" rx="8" class="dg-h"/>
+  <rect x="110" y="90" width="64" height="54" rx="8" class="dg-h"/>
+  <rect x="180" y="90" width="64" height="54" rx="8" class="dg-h"/>
+  <rect x="250" y="90" width="64" height="54" rx="8" class="dg-h"/>
+  <rect x="320" y="90" width="64" height="54" rx="8" class="dg-h"/>
+  <rect x="390" y="90" width="64" height="54" rx="8" class="dg-c"/>
+  <rect x="460" y="90" width="64" height="54" rx="8" class="dg-c"/>
+  <rect x="530" y="90" width="64" height="54" rx="8" class="dg-c"/>
+  <g class="dg-tw" text-anchor="middle" dominant-baseline="central">
+    <text x="72" y="117">1</text><text x="142" y="117">2</text><text x="212" y="117">3</text>
+    <text x="282" y="117">4</text><text x="352" y="117">5</text>
+  </g>
+  <!-- size / capacity -->
+  <path d="M40 158v8H384v-8" class="dg-l"/>
+  <text x="212" y="188" class="dg-m" text-anchor="middle">size = 5 (zajęte)</text>
+  <path d="M40 200v8H594v-8" class="dg-l"/>
+  <text x="317" y="230" class="dg-m" text-anchor="middle">capacity = 8 (zarezerwowane)</text>
+  <!-- realokacja -->
+  <text x="40" y="274" class="dg-mh">push_back, gdy size == capacity:</text>
+  <rect x="40" y="292" width="40" height="36" rx="6" class="dg-hf"/>
+  <rect x="84" y="292" width="40" height="36" rx="6" class="dg-hf"/>
+  <rect x="128" y="292" width="40" height="36" rx="6" class="dg-hf"/>
+  <rect x="172" y="292" width="40" height="36" rx="6" class="dg-hf"/>
+  <path d="M226 310H284" class="dg-lk" marker-end="url(#dg-ahk)"/>
+  <rect x="300" y="292" width="40" height="36" rx="6" class="dg-h"/>
+  <rect x="344" y="292" width="40" height="36" rx="6" class="dg-h"/>
+  <rect x="388" y="292" width="40" height="36" rx="6" class="dg-h"/>
+  <rect x="432" y="292" width="40" height="36" rx="6" class="dg-h"/>
+  <rect x="476" y="292" width="40" height="36" rx="6" class="dg-k"/>
+  <rect x="520" y="292" width="40" height="36" rx="6" class="dg-c"/>
+  <rect x="564" y="292" width="40" height="36" rx="6" class="dg-c"/>
+  <rect x="608" y="292" width="40" height="36" rx="6" class="dg-c"/>
+  <g class="dg-tw" text-anchor="middle" dominant-baseline="central">
+    <text x="60" y="310">1</text><text x="104" y="310">2</text><text x="148" y="310">3</text><text x="192" y="310">4</text>
+    <text x="320" y="310">1</text><text x="364" y="310">2</text><text x="408" y="310">3</text><text x="452" y="310">4</text>
+    <text x="496" y="310">5</text>
+  </g>
+  <text x="40" y="354" class="dg-m">stary blok: zwolniony</text>
+  <text x="300" y="354" class="dg-m">nowy, 2× większy blok, stare adresy przestają istnieć</text>
+</svg>
