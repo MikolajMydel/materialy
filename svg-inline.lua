@@ -1,4 +1,3 @@
--- Wstawia pliki .svg bezpośrednio do HTML, żeby schematy brały kolory ze strony (jasny/ciemny motyw).
 function Image(el)
   if not el.src:match("%.svg$") then return nil end
   local f = io.open(el.src, "r")
