@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 230">
+  <rect class="dg-frame" x="20" y="30" width="180" height="170"/>
+  <text class="dg-m" x="110" y="48" text-anchor="middle" dominant-baseline="central">stos</text>
+  <rect class="dg-c" x="40" y="70" width="140" height="44"/>
+  <text class="dg-t" x="110" y="92" text-anchor="middle" dominant-baseline="central">a</text>
+  <rect class="dg-c" x="40" y="140" width="140" height="44"/>
+  <text class="dg-t" x="110" y="162" text-anchor="middle" dominant-baseline="central">b</text>
+
+  <rect class="dg-frame" x="250" y="30" width="410" height="170"/>
+  <text class="dg-m" x="455" y="48" text-anchor="middle" dominant-baseline="central">sterta</text>
+  <rect class="dg-k" x="280" y="80" width="170" height="60"/>
+  <text class="dg-tw" x="365" y="110" text-anchor="middle" dominant-baseline="central">use_count = 2</text>
+  <text class="dg-mh" x="365" y="160" text-anchor="middle" dominant-baseline="central">blok kontrolny</text>
+  <rect class="dg-h" x="510" y="80" width="130" height="60"/>
+  <text class="dg-tw" x="575" y="110" text-anchor="middle" dominant-baseline="central">int 42</text>
+  <text class="dg-m" x="575" y="160" text-anchor="middle" dominant-baseline="central">obiekt</text>
+
+  <line class="dg-l" x1="180" y1="92" x2="276" y2="100" marker-end="url(#dg-ah)"/>
+  <line class="dg-l" x1="180" y1="162" x2="276" y2="122" marker-end="url(#dg-ah)"/>
+  <line class="dg-lk" x1="450" y1="110" x2="506" y2="110" marker-end="url(#dg-ahk)"/>
+</svg>

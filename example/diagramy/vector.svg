@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 300">
+  <rect class="dg-k" x="76" y="20" width="80" height="36" rx="8"/>
+  <text class="dg-tw" x="116" y="38" text-anchor="middle" dominant-baseline="central">begin</text>
+  <rect class="dg-k" x="366" y="20" width="60" height="36" rx="8"/>
+  <text class="dg-tw" x="396" y="38" text-anchor="middle" dominant-baseline="central">end</text>
+  <rect class="dg-k" x="492" y="20" width="144" height="36" rx="8"/>
+  <text class="dg-tw" x="564" y="38" text-anchor="middle" dominant-baseline="central">end_of_storage</text>
+  <line class="dg-lk" x1="116" y1="56" x2="116" y2="96" marker-end="url(#dg-ahk)"/>
+  <line class="dg-lk" x1="396" y1="56" x2="396" y2="96" marker-end="url(#dg-ahk)"/>
+  <line class="dg-lk" x1="564" y1="56" x2="564" y2="96" marker-end="url(#dg-ahk)"/>
+  <rect class="dg-h" x="116" y="100" width="56" height="44" rx="6"/>
+  <text class="dg-tw" x="144" y="122" text-anchor="middle" dominant-baseline="central">1</text>
+  <rect class="dg-h" x="172" y="100" width="56" height="44" rx="6"/>
+  <text class="dg-tw" x="200" y="122" text-anchor="middle" dominant-baseline="central">2</text>
+  <rect class="dg-h" x="228" y="100" width="56" height="44" rx="6"/>
+  <text class="dg-tw" x="256" y="122" text-anchor="middle" dominant-baseline="central">3</text>
+  <rect class="dg-h" x="284" y="100" width="56" height="44" rx="6"/>
+  <text class="dg-tw" x="312" y="122" text-anchor="middle" dominant-baseline="central">4</text>
+  <rect class="dg-h" x="340" y="100" width="56" height="44" rx="6"/>
+  <text class="dg-tw" x="368" y="122" text-anchor="middle" dominant-baseline="central">5</text>
+  <rect class="dg-c" x="396" y="100" width="56" height="44" rx="6"/>
+  <rect class="dg-c" x="452" y="100" width="56" height="44" rx="6"/>
+  <rect class="dg-c" x="508" y="100" width="56" height="44" rx="6"/>
+  <text class="dg-m" x="340" y="164" text-anchor="middle" dominant-baseline="central">size = 5, capacity = 8, jeden ciągły blok na stercie</text>
+  <text class="dg-mh" x="340" y="198" text-anchor="middle" dominant-baseline="central">push_back, gdy size == capacity</text>
+  <rect class="dg-hf" x="40" y="220" width="40" height="40" rx="6"/>
+  <text class="dg-tw" x="60" y="240" text-anchor="middle" dominant-baseline="central">1</text>
+  <rect class="dg-hf" x="80" y="220" width="40" height="40" rx="6"/>
+  <text class="dg-tw" x="100" y="240" text-anchor="middle" dominant-baseline="central">2</text>
+  <rect class="dg-hf" x="120" y="220" width="40" height="40" rx="6"/>
+  <text class="dg-tw" x="140" y="240" text-anchor="middle" dominant-baseline="central">3</text>
+  <rect class="dg-hf" x="160" y="220" width="40" height="40" rx="6"/>
+  <text class="dg-tw" x="180" y="240" text-anchor="middle" dominant-baseline="central">4</text>
+  <line class="dg-l" x1="204" y1="240" x2="316" y2="240" marker-end="url(#dg-ah)"/>
+  <text class="dg-m" x="260" y="226" text-anchor="middle" dominant-baseline="central">przenieś</text>
+  <rect class="dg-h" x="320" y="220" width="40" height="40" rx="6"/>
+  <text class="dg-tw" x="340" y="240" text-anchor="middle" dominant-baseline="central">1</text>
+  <rect class="dg-h" x="360" y="220" width="40" height="40" rx="6"/>
+  <text class="dg-tw" x="380" y="240" text-anchor="middle" dominant-baseline="central">2</text>
+  <rect class="dg-h" x="400" y="220" width="40" height="40" rx="6"/>
+  <text class="dg-tw" x="420" y="240" text-anchor="middle" dominant-baseline="central">3</text>
+  <rect class="dg-h" x="440" y="220" width="40" height="40" rx="6"/>
+  <text class="dg-tw" x="460" y="240" text-anchor="middle" dominant-baseline="central">4</text>
+  <rect class="dg-k" x="480" y="220" width="40" height="40" rx="6"/>
+  <text class="dg-tw" x="500" y="240" text-anchor="middle" dominant-baseline="central">5</text>
+  <rect class="dg-c" x="520" y="220" width="40" height="40" rx="6"/>
+  <rect class="dg-c" x="560" y="220" width="40" height="40" rx="6"/>
+  <rect class="dg-c" x="600" y="220" width="40" height="40" rx="6"/>
+  <text class="dg-m" x="120" y="278" text-anchor="middle" dominant-baseline="central">stary blok (zwolniony)</text>
+  <text class="dg-m" x="480" y="278" text-anchor="middle" dominant-baseline="central">nowy blok, capacity 4 → 8</text>
+</svg>

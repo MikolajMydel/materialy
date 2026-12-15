@@ -1,0 +1,726 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Inteligentne wskaźniki</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,400;0,600;1,400&family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+html { -webkit-text-size-adjust: 100%; }
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+div.sourceCode { margin: 1em 0; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+  { counter-reset: source-line 0; }
+pre.numberSource code > span
+  { position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+  { content: counter(source-line);
+    position: relative; left: -1em; text-align: right; vertical-align: baseline;
+    border: none; display: inline-block;
+    -webkit-touch-callout: none; -webkit-user-select: none;
+    -khtml-user-select: none; -moz-user-select: none;
+    -ms-user-select: none; user-select: none;
+    padding: 0 4px; width: 4em;
+    background-color: #232629;
+    color: #7a7c7d;
+  }
+pre.numberSource { margin-left: 3em; border-left: 1px solid #7a7c7d;  padding-left: 4px; }
+div.sourceCode
+  { color: #cfcfc2; background-color: #232629; }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+}
+code span { color: #cfcfc2; } /* Normal */
+code span.al { color: #95da4c; background-color: #4d1f24; font-weight: bold; } /* Alert */
+code span.an { color: #3f8058; } /* Annotation */
+code span.at { color: #2980b9; } /* Attribute */
+code span.bn { color: #f67400; } /* BaseN */
+code span.bu { color: #7f8c8d; } /* BuiltIn */
+code span.cf { color: #fdbc4b; font-weight: bold; } /* ControlFlow */
+code span.ch { color: #3daee9; } /* Char */
+code span.cn { color: #27aeae; font-weight: bold; } /* Constant */
+code span.co { color: #7a7c7d; } /* Comment */
+code span.cv { color: #7f8c8d; } /* CommentVar */
+code span.do { color: #a43340; } /* Documentation */
+code span.dt { color: #2980b9; } /* DataType */
+code span.dv { color: #f67400; } /* DecVal */
+code span.er { color: #da4453; text-decoration: underline; } /* Error */
+code span.ex { color: #0099ff; font-weight: bold; } /* Extension */
+code span.fl { color: #f67400; } /* Float */
+code span.fu { color: #8e44ad; } /* Function */
+code span.im { color: #27ae60; } /* Import */
+code span.in { color: #c45b00; } /* Information */
+code span.kw { color: #cfcfc2; font-weight: bold; } /* Keyword */
+code span.op { color: #cfcfc2; } /* Operator */
+code span.ot { color: #27ae60; } /* Other */
+code span.pp { color: #27ae60; } /* Preprocessor */
+code span.re { color: #2980b9; background-color: #153042; } /* RegionMarker */
+code span.sc { color: #3daee9; } /* SpecialChar */
+code span.ss { color: #da4453; } /* SpecialString */
+code span.st { color: #f44f4f; } /* String */
+code span.va { color: #27aeae; } /* Variable */
+code span.vs { color: #da4453; } /* VerbatimString */
+code span.wa { color: #da4453; } /* Warning */
+:root {
+  --paper: #f6f3ec;
+  --card: #fffdf8;
+  --ink: #1d1b22;
+  --muted: #6b6672;
+  --line: #e3ddd0;
+  --hot: #e8590c;
+  --cool: #3b5bdb;
+  --mark: #f5c518;
+  --code-inline: #fbe7da;
+  --code-bg: #1f1d2b;
+  --tint-cool: #e6ebfb;
+  --on-hot: #fff;
+  --tint-good: #e3f3e6;
+  --tint-bad: #fbe6e1;
+  --good: #2b8a3e;
+  --bad: #c92a2a;
+  --measure: 56rem;
+  --sans: "Bricolage Grotesque", system-ui, sans-serif;
+  --serif: "Atkinson Hyperlegible Next", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, Menlo, monospace;
+  color-scheme: light dark;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --paper: #15141a;
+    --card: #1c1b23;
+    --ink: #ebe8f0;
+    --muted: #9b96a5;
+    --line: #2e2c38;
+    --hot: #ff8a4c;
+    --cool: #8ea6ff;
+    --mark: #7a5a00;
+    --code-inline: #3a2a22;
+    --code-bg: #101017;
+    --tint-cool: #1e2440;
+    --on-hot: #15141a;
+    --tint-good: #17291c;
+    --tint-bad: #321b19;
+    --good: #69db7c;
+    --bad: #ff8787;
+  }
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 2rem; font-size: 125%; }
+@media (max-width: 700px) { html { font-size: 106.25%; } }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+body {
+  margin: 0; background: var(--paper); color: var(--ink);
+  font: 1.1rem/1.7 var(--serif);
+  -webkit-font-smoothing: antialiased;
+}
+
+#progress { position: fixed; inset: 0 0 auto 0; height: 5px; z-index: 20; }
+#progress-bar {
+  height: 100%; background: linear-gradient(90deg, var(--hot), var(--cool));
+  transform-origin: left; transform: scaleX(0);
+}
+
+.layout { max-width: calc(var(--measure) + 23rem); margin: 0 auto; padding: 0 1.5rem 7rem; }
+main { max-width: var(--measure); margin: 0 auto; }
+
+.hero { max-width: var(--measure); margin: 0 auto; padding: 5rem 0 2.5rem; }
+.hero h1 {
+  font: 700 clamp(2.4rem, 6vw, 3.6rem)/1.05 var(--sans);
+  letter-spacing: -.01em; margin: 0;
+}
+.hero h1::after {
+  content: ""; display: block; width: 4.5rem; height: 6px; margin-top: 1.25rem;
+  border-radius: 3px; background: linear-gradient(90deg, var(--hot), var(--cool));
+}
+.hero .subtitle { font-size: 1.2rem; color: var(--muted); margin: 1.25rem 0 0; }
+
+#TOC {
+  font: 500 .95rem/1.45 var(--sans);
+  background: var(--card); border: 1px solid var(--line); border-radius: 14px;
+  padding: 1.25rem 1.5rem; margin: 0 auto 3rem; max-width: var(--measure);
+}
+#TOC::before {
+  content: "Spis treści"; display: block; margin-bottom: .75rem;
+  font: 700 1.05rem var(--sans); color: var(--ink);
+}
+#TOC ul { list-style: none; margin: 0; padding: 0; }
+#TOC > ul { counter-reset: toc; }
+#TOC > ul > li { margin: 0 0 1rem; }
+#TOC > ul > li > a {
+  display: block; font-weight: 700; color: var(--muted); margin-bottom: .35rem;
+}
+#TOC ul ul li { counter-increment: toc; margin: .25rem 0; font-weight: 400; }
+#TOC ul ul a::before {
+  content: counter(toc, decimal-leading-zero); color: var(--hot);
+  font: 600 .8rem var(--mono); margin-right: .6rem;
+}
+#TOC a { color: var(--ink); text-decoration: none; transition: color .15s; }
+#TOC a:hover { color: var(--cool); }
+#TOC a.active { color: var(--cool); font-weight: 700; }
+
+@media (min-width: 1400px) {
+  .layout { display: grid; grid-template-columns: 17rem minmax(0, 1fr); grid-template-rows: auto 1fr; column-gap: 5rem; }
+  .hero { grid-column: 2; margin: 0; }
+  #TOC {
+    grid-column: 1; grid-row: 1 / span 2; position: sticky; top: 2.5rem; align-self: start;
+    margin: 5rem 0 0; max-height: calc(100vh - 5rem); overflow: auto;
+    background: none; border: 0; padding: 0;
+  }
+  main { grid-column: 2; margin: 0; }
+}
+
+main { counter-reset: h2; }
+main h1 {
+  font: 700 clamp(1.9rem, 4vw, 2.5rem)/1.1 var(--sans); letter-spacing: -.01em;
+  margin: 6rem 0 1.5rem; padding-bottom: 1rem; border-bottom: 2px solid var(--ink);
+}
+main > h1:first-child { margin-top: 0; }
+h2, h3, h4 { font-family: var(--sans); line-height: 1.2; letter-spacing: -.01em; }
+h2 {
+  counter-increment: h2;
+  font-size: 1.85rem; margin: 4.5rem 0 1rem;
+  position: relative; padding-left: 3.3rem;
+}
+h2::before {
+  content: counter(h2, decimal-leading-zero);
+  font: 600 1rem var(--mono); color: var(--paper); background: var(--hot);
+  padding: .2rem .5rem; border-radius: 6px;
+  position: absolute; left: 0; top: .3rem;
+}
+h2 .sub { display: block; margin-top: .35rem; font-size: .8em; color: var(--muted); }
+h3 { font-size: 1.25rem; margin: 2.5rem 0 .6rem; color: var(--cool); }
+
+p, ul, ol { margin: 0 0 1.1rem; }
+li { margin: .35rem 0; }
+li::marker { color: var(--hot); }
+li > ul, li > ol { margin: .35rem 0; }
+a { color: var(--cool); text-underline-offset: 3px; }
+strong {
+  font-weight: 600;
+  background: linear-gradient(transparent 82%, var(--mark) 82%);
+  padding: 0 .1em;
+}
+
+code {
+  overflow-wrap: anywhere;
+  font: .84em var(--mono); background: var(--code-inline);
+  padding: .12em .4em; border-radius: 5px;
+}
+strong code, th code, h2 code, #TOC code { background: transparent; color: inherit; padding: 0; }
+h2 code { font-size: .9em; font-weight: 600; }
+td code { overflow-wrap: normal; white-space: nowrap; }
+#TOC code { font-size: .92em; }
+pre {
+  background: var(--code-bg); color: #e7e3f4;
+  padding: 1.2rem 1.4rem; border-radius: 12px; overflow-x: auto;
+  font-size: .9rem; line-height: 1.6; margin: 1.5rem 0;
+  box-shadow: 0 8px 24px rgb(0 0 0 / .12);
+}
+pre code { overflow-wrap: normal; background: none; padding: 0; font-size: inherit; color: inherit; }
+div.sourceCode { background: none; margin: 1.5rem 0; }
+
+blockquote {
+  margin: 1.5rem 0; padding: 1rem 1.25rem;
+  background: var(--tint-cool); border-radius: 12px; font-size: 1.15rem;
+}
+blockquote p:last-child { margin: 0; }
+
+details {
+  background: var(--card); border: 1px solid var(--line); border-radius: 12px;
+  padding: .8rem 1.2rem; margin: 1.5rem 0;
+}
+summary { cursor: pointer; font: 700 1rem var(--sans); color: var(--cool); }
+summary code { font-weight: 400; }
+details[open] summary { margin-bottom: .75rem; }
+
+table {
+  width: 100%; border-collapse: separate; border-spacing: 0; margin: 1.5rem 0;
+  font: .95rem/1.5 var(--sans);
+  border: 1px solid var(--line); border-radius: 12px; overflow: hidden;
+}
+th { background: var(--ink); color: var(--paper); font-weight: 700; text-align: left; }
+th, td { padding: .6rem .9rem; }
+tbody tr:nth-child(even) { background: var(--card); }
+td { border-top: 1px solid var(--line); }
+
+.porownanie { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin: 1.75rem 0; }
+@media (max-width: 640px) { .porownanie { grid-template-columns: 1fr; } }
+.plus, .minus { border-radius: 12px; padding: 1rem 1.25rem; font-size: 1rem; }
+.plus { background: var(--tint-good); }
+.minus { background: var(--tint-bad); }
+.plus > p:first-child strong, .minus > p:first-child strong {
+  background: none; font: 700 1rem var(--sans); padding: 0;
+}
+.plus > p:first-child strong { color: var(--good); }
+.minus > p:first-child strong { color: var(--bad); }
+.plus > p:first-child strong::before { content: "✓ "; }
+.minus > p:first-child strong::before { content: "✗ "; }
+.plus ul, .minus ul { margin: 0; padding-left: 1.1rem; }
+.plus li::marker { color: var(--good); }
+.minus li::marker { color: var(--bad); }
+
+.sortable th { cursor: pointer; user-select: none; }
+.sortable th::after { content: " ↕"; opacity: .45; font-weight: 400; }
+.sortable th[aria-sort="ascending"]::after { content: " ▲"; opacity: 1; color: var(--hot); }
+.sortable th[aria-sort="descending"]::after { content: " ▼"; opacity: 1; color: var(--hot); }
+.sortable th:hover { background: var(--cool); }
+.sortable td:not(:first-child) { white-space: nowrap; }
+.sortable td:last-child { white-space: normal; }
+.stars { color: var(--hot); letter-spacing: .1em; }
+
+figure { margin: 2rem 0; }
+img { max-width: 100%; height: auto; border-radius: 10px; }
+figure svg {
+  display: block; width: 100%; height: auto;
+  background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 1.25rem;
+}
+
+.pan {
+  position: relative; height: min(75vh, 720px); overflow: hidden; cursor: grab;
+  background: var(--card); border: 1px solid var(--line); border-radius: 14px;
+  touch-action: none; user-select: none;
+}
+.pan:active { cursor: grabbing; }
+.pan-stage { transform-origin: 0 0; will-change: transform; }
+.pan svg { width: auto; max-width: none; background: none; border: 0; border-radius: 0; padding: 0; }
+.pan-ui { position: absolute; right: .75rem; top: .75rem; display: flex; gap: .4rem; }
+.pan-ui button {
+  width: 36px; height: 36px; border-radius: 10px; cursor: pointer;
+  border: 1px solid var(--line); background: var(--paper); color: var(--ink);
+  font: 700 1rem var(--sans);
+}
+.pan-ui button:hover { border-color: var(--cool); color: var(--cool); }
+.pan-hint {
+  position: absolute; left: .75rem; bottom: .75rem; pointer-events: none;
+  font: 500 .8rem var(--sans); color: var(--muted);
+  background: var(--paper); border: 1px solid var(--line); border-radius: 999px; padding: .3rem .7rem;
+}
+figcaption { font: .9rem/1.4 var(--sans); color: var(--muted); text-align: center; margin-top: .7rem; }
+.dg-c { fill: var(--paper); stroke: var(--line); stroke-width: 1.5; }
+.dg-h { fill: var(--hot); }
+.dg-hf { fill: var(--hot); opacity: .35; }
+.dg-k { fill: var(--cool); }
+.dg-inv { fill: var(--ink); }
+.dg-box { fill: var(--paper); stroke: var(--line); stroke-width: 1.5; }
+.dg-boxk { fill: none; stroke: var(--cool); stroke-width: 2.5; }
+.dg-frame { fill: none; stroke: var(--muted); stroke-width: 1.5; stroke-dasharray: 6 5; }
+.dg-l { stroke: var(--muted); stroke-width: 1.5; fill: none; }
+.dg-lk { stroke: var(--cool); stroke-width: 2; fill: none; }
+.dg-t, .dg-tw, .dg-tinv, .dg-tk { font: 600 15px var(--mono); }
+.dg-t { fill: var(--ink); }
+.dg-tw { fill: var(--on-hot); }
+.dg-tinv { fill: var(--paper); }
+.dg-tk { fill: var(--cool); font-size: 14px; }
+.dg-m { font: 500 13px var(--sans); fill: var(--muted); }
+.dg-q { font: 600 14px var(--sans); fill: var(--ink); }
+.dg-tws { font: 600 13px var(--mono); fill: var(--on-hot); }
+.dg-mh { font: 600 13px var(--sans); fill: var(--hot); }
+.dg-ah { fill: var(--muted); }
+.dg-ahk { fill: var(--cool); }
+
+.skip {
+  background: var(--tint-cool); border-radius: 14px; padding: 1.25rem 1.5rem; margin: 0 0 3rem;
+}
+.skip p:last-child { margin: 0; }
+.skip a {
+  display: inline-block; margin-top: .25rem; padding: .55rem 1.1rem; border-radius: 999px;
+  background: var(--cool); color: var(--on-hot); font: 700 .95rem var(--sans); text-decoration: none;
+}
+.skip a:hover { filter: brightness(1.1); }
+
+hr { border: 0; height: 1px; background: var(--line); margin: 3rem 0; }
+
+#to-top {
+  position: fixed; right: 1.25rem; bottom: 1.25rem; z-index: 20;
+  width: 48px; height: 48px; border-radius: 50%; border: 0; cursor: pointer;
+  background: var(--ink); color: var(--paper); font: 700 1.2rem var(--sans);
+  box-shadow: 0 6px 18px rgb(0 0 0 / .2); transition: transform .15s;
+}
+#to-top:hover { transform: translateY(-2px); }
+:focus-visible { outline: 3px solid var(--cool); outline-offset: 2px; }
+
+@media print {
+  #progress, #to-top { display: none; }
+  pre { box-shadow: none; }
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <marker id="dg-ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="dg-ah"/></marker>
+    <marker id="dg-ahk" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="dg-ahk"/></marker>
+  </defs>
+</svg>
+<div id="progress" aria-hidden="true"><div id="progress-bar"></div></div>
+
+<div class="layout">
+  <header class="hero">
+    <h1>Inteligentne wskaźniki</h1>
+    <p class="subtitle">unique_ptr, shared_ptr, weak_ptr: kto sprząta
+pamięć</p>
+  </header>
+  <nav id="TOC" aria-label="Spis treści">
+<ul>
+<li><a href="#podstawy" id="toc-podstawy">Podstawy</a>
+<ul>
+<li><a href="#po-co-to-wszystko-problem-z-new-i-delete"
+id="toc-po-co-to-wszystko-problem-z-new-i-delete">Po co to wszystko
+<span class="sub">problem z new i delete</span></a></li>
+</ul></li>
+<li><a href="#typy" id="toc-typy">Typy wskaźników</a>
+<ul>
+<li><a href="#unique_ptr-jeden-właściciel"
+id="toc-unique_ptr-jeden-właściciel">unique_ptr <span class="sub">jeden
+właściciel</span></a></li>
+<li><a href="#shared_ptr-i-weak_ptr-współdzielenie"
+id="toc-shared_ptr-i-weak_ptr-współdzielenie">shared_ptr i weak_ptr
+<span class="sub">współdzielenie</span></a></li>
+</ul></li>
+<li><a href="#wybor" id="toc-wybor">Wybór</a>
+<ul>
+<li><a href="#porównanie-który-kiedy"
+id="toc-porównanie-który-kiedy">Porównanie <span class="sub">który
+kiedy</span></a></li>
+</ul></li>
+<li><a href="#dodatek" id="toc-dodatek">Dodatek</a>
+<ul>
+<li><a href="#schemat-z-promptu-test-prompt-diagram.md"
+id="toc-schemat-z-promptu-test-prompt-diagram.md">Schemat z promptu
+<span class="sub">test PROMPT-DIAGRAM.md</span></a></li>
+</ul></li>
+</ul>
+  </nav>
+  <main id="content">
+<h1 id="podstawy">Podstawy</h1>
+<h2 id="po-co-to-wszystko-problem-z-new-i-delete">Po co to wszystko
+<span class="sub">problem z new i delete</span></h2>
+<p>Każde <code>new</code> wymaga dokładnie jednego <code>delete</code>.
+Wyjątek, wczesny <code>return</code> albo zapomnienie i pamięć wycieka.
+<strong>Inteligentny wskaźnik</strong> to obiekt, który sam woła
+<code>delete</code> w destruktorze, czyli stosuje RAII do pamięci.</p>
+<div class="skip">
+<p><strong>Znasz już RAII?</strong> Od razu do konkretnych typów. <a
+href="#typy">Przejdź dalej ↓</a></p>
+</div>
+<h1 id="typy">Typy wskaźników</h1>
+<h2 id="unique_ptr-jeden-właściciel">unique_ptr <span class="sub">jeden
+właściciel</span></h2>
+<p><code>std::unique_ptr</code> nie da się skopiować, można go tylko
+przenieść. Po <code>std::move</code> stary wskaźnik jest pusty, a obiekt
+zostaje zniszczony, gdy kończy się życie ostatniego właściciela.</p>
+<div class="sourceCode" id="cb1"><pre
+class="sourceCode cpp"><code class="sourceCode cpp"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="pp">#include </span><span class="im">&lt;iostream&gt;</span></span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="pp">#include </span><span class="im">&lt;memory&gt;</span></span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a><span class="kw">struct</span> Plik <span class="op">{</span></span>
+<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a>    Plik<span class="op">()</span>  <span class="op">{</span> <span class="bu">std::</span>cout <span class="op">&lt;&lt;</span> <span class="st">&quot;otwieram</span><span class="sc">\n</span><span class="st">&quot;</span><span class="op">;</span> <span class="op">}</span></span>
+<span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a>    <span class="op">~</span>Plik<span class="op">()</span> <span class="op">{</span> <span class="bu">std::</span>cout <span class="op">&lt;&lt;</span> <span class="st">&quot;zamykam</span><span class="sc">\n</span><span class="st">&quot;</span><span class="op">;</span> <span class="op">}</span></span>
+<span id="cb1-7"><a href="#cb1-7" aria-hidden="true" tabindex="-1"></a><span class="op">};</span></span>
+<span id="cb1-8"><a href="#cb1-8" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-9"><a href="#cb1-9" aria-hidden="true" tabindex="-1"></a><span class="dt">int</span> main<span class="op">()</span> <span class="op">{</span></span>
+<span id="cb1-10"><a href="#cb1-10" aria-hidden="true" tabindex="-1"></a>    <span class="kw">auto</span> p <span class="op">=</span> <span class="bu">std::</span>make_unique<span class="op">&lt;</span>Plik<span class="op">&gt;();</span></span>
+<span id="cb1-11"><a href="#cb1-11" aria-hidden="true" tabindex="-1"></a>    <span class="kw">auto</span> q <span class="op">=</span> <span class="bu">std::</span>move<span class="op">(</span>p<span class="op">);</span></span>
+<span id="cb1-12"><a href="#cb1-12" aria-hidden="true" tabindex="-1"></a>    <span class="bu">std::</span>cout <span class="op">&lt;&lt;</span> <span class="st">&quot;p puste: &quot;</span> <span class="op">&lt;&lt;</span> <span class="op">(</span>p <span class="op">==</span> <span class="kw">nullptr</span><span class="op">)</span> <span class="op">&lt;&lt;</span> <span class="ch">&#39;</span><span class="sc">\n</span><span class="ch">&#39;</span><span class="op">;</span></span>
+<span id="cb1-13"><a href="#cb1-13" aria-hidden="true" tabindex="-1"></a>    <span class="bu">std::</span>cout <span class="op">&lt;&lt;</span> <span class="st">&quot;koniec main</span><span class="sc">\n</span><span class="st">&quot;</span><span class="op">;</span></span>
+<span id="cb1-14"><a href="#cb1-14" aria-hidden="true" tabindex="-1"></a><span class="op">}</span></span></code></pre></div>
+<p>Wynik:</p>
+<pre class="text"><code>otwieram
+p puste: 1
+koniec main
+zamykam</code></pre>
+<h2 id="shared_ptr-i-weak_ptr-współdzielenie">shared_ptr i weak_ptr
+<span class="sub">współdzielenie</span></h2>
+<p><code>std::shared_ptr</code> liczy właścicieli w osobnym
+<strong>bloku kontrolnym</strong>. Obiekt ginie, gdy licznik spada do
+zera. <code>std::weak_ptr</code> patrzy na obiekt, ale nie zwiększa
+licznika.</p>
+<figure>
+<svg role="img" aria-label="Dwa shared_ptr na stosie wskazują ten sam blok kontrolny, który wskazuje obiekt na stercie" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 230">
+  <rect class="dg-frame" x="20" y="30" width="180" height="170"/>
+  <text class="dg-m" x="110" y="48" text-anchor="middle" dominant-baseline="central">stos</text>
+  <rect class="dg-c" x="40" y="70" width="140" height="44"/>
+  <text class="dg-t" x="110" y="92" text-anchor="middle" dominant-baseline="central">a</text>
+  <rect class="dg-c" x="40" y="140" width="140" height="44"/>
+  <text class="dg-t" x="110" y="162" text-anchor="middle" dominant-baseline="central">b</text>
+
+  <rect class="dg-frame" x="250" y="30" width="410" height="170"/>
+  <text class="dg-m" x="455" y="48" text-anchor="middle" dominant-baseline="central">sterta</text>
+  <rect class="dg-k" x="280" y="80" width="170" height="60"/>
+  <text class="dg-tw" x="365" y="110" text-anchor="middle" dominant-baseline="central">use_count = 2</text>
+  <text class="dg-mh" x="365" y="160" text-anchor="middle" dominant-baseline="central">blok kontrolny</text>
+  <rect class="dg-h" x="510" y="80" width="130" height="60"/>
+  <text class="dg-tw" x="575" y="110" text-anchor="middle" dominant-baseline="central">int 42</text>
+  <text class="dg-m" x="575" y="160" text-anchor="middle" dominant-baseline="central">obiekt</text>
+
+  <line class="dg-l" x1="180" y1="92" x2="276" y2="100" marker-end="url(#dg-ah)"/>
+  <line class="dg-l" x1="180" y1="162" x2="276" y2="122" marker-end="url(#dg-ah)"/>
+  <line class="dg-lk" x1="450" y1="110" x2="506" y2="110" marker-end="url(#dg-ahk)"/>
+</svg>
+
+<figcaption>Dwa shared_ptr na stosie wskazują ten sam blok kontrolny,
+który wskazuje obiekt na stercie</figcaption>
+</figure>
+<div class="sourceCode" id="cb3"><pre
+class="sourceCode cpp"><code class="sourceCode cpp"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="pp">#include </span><span class="im">&lt;iostream&gt;</span></span>
+<span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a><span class="pp">#include </span><span class="im">&lt;memory&gt;</span></span>
+<span id="cb3-3"><a href="#cb3-3" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb3-4"><a href="#cb3-4" aria-hidden="true" tabindex="-1"></a><span class="dt">int</span> main<span class="op">()</span> <span class="op">{</span></span>
+<span id="cb3-5"><a href="#cb3-5" aria-hidden="true" tabindex="-1"></a>    <span class="kw">auto</span> a <span class="op">=</span> <span class="bu">std::</span>make_shared<span class="op">&lt;</span><span class="dt">int</span><span class="op">&gt;(</span><span class="dv">42</span><span class="op">);</span></span>
+<span id="cb3-6"><a href="#cb3-6" aria-hidden="true" tabindex="-1"></a>    <span class="bu">std::</span>cout <span class="op">&lt;&lt;</span> <span class="st">&quot;licznik: &quot;</span> <span class="op">&lt;&lt;</span> a<span class="op">.</span>use_count<span class="op">()</span> <span class="op">&lt;&lt;</span> <span class="ch">&#39;</span><span class="sc">\n</span><span class="ch">&#39;</span><span class="op">;</span></span>
+<span id="cb3-7"><a href="#cb3-7" aria-hidden="true" tabindex="-1"></a>    <span class="op">{</span></span>
+<span id="cb3-8"><a href="#cb3-8" aria-hidden="true" tabindex="-1"></a>        <span class="kw">auto</span> b <span class="op">=</span> a<span class="op">;</span></span>
+<span id="cb3-9"><a href="#cb3-9" aria-hidden="true" tabindex="-1"></a>        <span class="bu">std::</span>cout <span class="op">&lt;&lt;</span> <span class="st">&quot;licznik: &quot;</span> <span class="op">&lt;&lt;</span> a<span class="op">.</span>use_count<span class="op">()</span> <span class="op">&lt;&lt;</span> <span class="ch">&#39;</span><span class="sc">\n</span><span class="ch">&#39;</span><span class="op">;</span></span>
+<span id="cb3-10"><a href="#cb3-10" aria-hidden="true" tabindex="-1"></a>    <span class="op">}</span></span>
+<span id="cb3-11"><a href="#cb3-11" aria-hidden="true" tabindex="-1"></a>    <span class="bu">std::</span>weak_ptr<span class="op">&lt;</span><span class="dt">int</span><span class="op">&gt;</span> w <span class="op">=</span> a<span class="op">;</span></span>
+<span id="cb3-12"><a href="#cb3-12" aria-hidden="true" tabindex="-1"></a>    <span class="bu">std::</span>cout <span class="op">&lt;&lt;</span> <span class="st">&quot;licznik: &quot;</span> <span class="op">&lt;&lt;</span> a<span class="op">.</span>use_count<span class="op">()</span> <span class="op">&lt;&lt;</span> <span class="ch">&#39;</span><span class="sc">\n</span><span class="ch">&#39;</span><span class="op">;</span></span>
+<span id="cb3-13"><a href="#cb3-13" aria-hidden="true" tabindex="-1"></a>    a<span class="op">.</span>reset<span class="op">();</span></span>
+<span id="cb3-14"><a href="#cb3-14" aria-hidden="true" tabindex="-1"></a>    <span class="bu">std::</span>cout <span class="op">&lt;&lt;</span> <span class="st">&quot;wygasł: &quot;</span> <span class="op">&lt;&lt;</span> w<span class="op">.</span>expired<span class="op">()</span> <span class="op">&lt;&lt;</span> <span class="ch">&#39;</span><span class="sc">\n</span><span class="ch">&#39;</span><span class="op">;</span></span>
+<span id="cb3-15"><a href="#cb3-15" aria-hidden="true" tabindex="-1"></a><span class="op">}</span></span></code></pre></div>
+<p>Wynik:</p>
+<pre class="text"><code>licznik: 1
+licznik: 2
+licznik: 1
+wygasł: 1</code></pre>
+<details>
+<summary>
+Dlaczego weak_ptr?
+</summary>
+<p>Dwa obiekty trzymające się nawzajem przez <code>shared_ptr</code>
+nigdy nie zejdą do licznika zero. Jedna strona cyklu powinna być
+<code>weak_ptr</code>.</p>
+</details>
+<h1 id="wybor">Wybór</h1>
+<h2 id="porównanie-który-kiedy">Porównanie <span class="sub">który
+kiedy</span></h2>
+<div class="porownanie">
+<div class="plus">
+<p><strong>unique_ptr dobry do</strong></p>
+<ul>
+<li>jednego, jasnego właściciela</li>
+<li>pól klasy i fabryk</li>
+</ul>
+</div>
+<div class="minus">
+<p><strong>shared_ptr słaby do</strong></p>
+<ul>
+<li>kodu, gdzie liczy się wydajność (licznik atomowy)</li>
+<li>cykli bez <code>weak_ptr</code></li>
+</ul>
+</div>
+</div>
+<div class="sortable">
+<table>
+<thead>
+<tr>
+<th>Typ</th>
+<th>Kopiowanie</th>
+<th>Koszt dostępu</th>
+<th>Polecany</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>unique_ptr</code></td>
+<td>—</td>
+<td>O(1)</td>
+<td>★★★</td>
+</tr>
+<tr>
+<td><code>shared_ptr</code></td>
+<td>O(1)</td>
+<td>O(1)</td>
+<td>★★</td>
+</tr>
+<tr>
+<td><code>weak_ptr</code></td>
+<td>O(1)</td>
+<td>O(1)</td>
+<td>★</td>
+</tr>
+</tbody>
+</table>
+</div>
+<h1 id="dodatek">Dodatek</h1>
+<h2 id="schemat-z-promptu-test-prompt-diagram.md">Schemat z promptu
+<span class="sub">test PROMPT-DIAGRAM.md</span></h2>
+<figure>
+<svg role="img" aria-label="std::vector: trzy wskaźniki nad blokiem 8 komórek i realokacja przy push_back" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 300">
+  <rect class="dg-k" x="76" y="20" width="80" height="36" rx="8"/>
+  <text class="dg-tw" x="116" y="38" text-anchor="middle" dominant-baseline="central">begin</text>
+  <rect class="dg-k" x="366" y="20" width="60" height="36" rx="8"/>
+  <text class="dg-tw" x="396" y="38" text-anchor="middle" dominant-baseline="central">end</text>
+  <rect class="dg-k" x="492" y="20" width="144" height="36" rx="8"/>
+  <text class="dg-tw" x="564" y="38" text-anchor="middle" dominant-baseline="central">end_of_storage</text>
+  <line class="dg-lk" x1="116" y1="56" x2="116" y2="96" marker-end="url(#dg-ahk)"/>
+  <line class="dg-lk" x1="396" y1="56" x2="396" y2="96" marker-end="url(#dg-ahk)"/>
+  <line class="dg-lk" x1="564" y1="56" x2="564" y2="96" marker-end="url(#dg-ahk)"/>
+  <rect class="dg-h" x="116" y="100" width="56" height="44" rx="6"/>
+  <text class="dg-tw" x="144" y="122" text-anchor="middle" dominant-baseline="central">1</text>
+  <rect class="dg-h" x="172" y="100" width="56" height="44" rx="6"/>
+  <text class="dg-tw" x="200" y="122" text-anchor="middle" dominant-baseline="central">2</text>
+  <rect class="dg-h" x="228" y="100" width="56" height="44" rx="6"/>
+  <text class="dg-tw" x="256" y="122" text-anchor="middle" dominant-baseline="central">3</text>
+  <rect class="dg-h" x="284" y="100" width="56" height="44" rx="6"/>
+  <text class="dg-tw" x="312" y="122" text-anchor="middle" dominant-baseline="central">4</text>
+  <rect class="dg-h" x="340" y="100" width="56" height="44" rx="6"/>
+  <text class="dg-tw" x="368" y="122" text-anchor="middle" dominant-baseline="central">5</text>
+  <rect class="dg-c" x="396" y="100" width="56" height="44" rx="6"/>
+  <rect class="dg-c" x="452" y="100" width="56" height="44" rx="6"/>
+  <rect class="dg-c" x="508" y="100" width="56" height="44" rx="6"/>
+  <text class="dg-m" x="340" y="164" text-anchor="middle" dominant-baseline="central">size = 5, capacity = 8, jeden ciągły blok na stercie</text>
+  <text class="dg-mh" x="340" y="198" text-anchor="middle" dominant-baseline="central">push_back, gdy size == capacity</text>
+  <rect class="dg-hf" x="40" y="220" width="40" height="40" rx="6"/>
+  <text class="dg-tw" x="60" y="240" text-anchor="middle" dominant-baseline="central">1</text>
+  <rect class="dg-hf" x="80" y="220" width="40" height="40" rx="6"/>
+  <text class="dg-tw" x="100" y="240" text-anchor="middle" dominant-baseline="central">2</text>
+  <rect class="dg-hf" x="120" y="220" width="40" height="40" rx="6"/>
+  <text class="dg-tw" x="140" y="240" text-anchor="middle" dominant-baseline="central">3</text>
+  <rect class="dg-hf" x="160" y="220" width="40" height="40" rx="6"/>
+  <text class="dg-tw" x="180" y="240" text-anchor="middle" dominant-baseline="central">4</text>
+  <line class="dg-l" x1="204" y1="240" x2="316" y2="240" marker-end="url(#dg-ah)"/>
+  <text class="dg-m" x="260" y="226" text-anchor="middle" dominant-baseline="central">przenieś</text>
+  <rect class="dg-h" x="320" y="220" width="40" height="40" rx="6"/>
+  <text class="dg-tw" x="340" y="240" text-anchor="middle" dominant-baseline="central">1</text>
+  <rect class="dg-h" x="360" y="220" width="40" height="40" rx="6"/>
+  <text class="dg-tw" x="380" y="240" text-anchor="middle" dominant-baseline="central">2</text>
+  <rect class="dg-h" x="400" y="220" width="40" height="40" rx="6"/>
+  <text class="dg-tw" x="420" y="240" text-anchor="middle" dominant-baseline="central">3</text>
+  <rect class="dg-h" x="440" y="220" width="40" height="40" rx="6"/>
+  <text class="dg-tw" x="460" y="240" text-anchor="middle" dominant-baseline="central">4</text>
+  <rect class="dg-k" x="480" y="220" width="40" height="40" rx="6"/>
+  <text class="dg-tw" x="500" y="240" text-anchor="middle" dominant-baseline="central">5</text>
+  <rect class="dg-c" x="520" y="220" width="40" height="40" rx="6"/>
+  <rect class="dg-c" x="560" y="220" width="40" height="40" rx="6"/>
+  <rect class="dg-c" x="600" y="220" width="40" height="40" rx="6"/>
+  <text class="dg-m" x="120" y="278" text-anchor="middle" dominant-baseline="central">stary blok (zwolniony)</text>
+  <text class="dg-m" x="480" y="278" text-anchor="middle" dominant-baseline="central">nowy blok, capacity 4 → 8</text>
+</svg>
+
+<figcaption>std::vector: trzy wskaźniki nad blokiem 8 komórek i
+realokacja przy push_back</figcaption>
+</figure>
+  </main>
+</div>
+
+<button id="to-top" aria-label="Wróć na górę" hidden>↑</button>
+<script>
+(() => {
+  const main = document.getElementById("content");
+  const bar = document.getElementById("progress-bar");
+  const toTop = document.getElementById("to-top");
+
+  function onScroll() {
+    const max = document.documentElement.scrollHeight - innerHeight;
+    const p = max > 0 ? Math.min(scrollY / max, 1) : 1;
+    bar.style.transform = `scaleX(${p})`;
+    toTop.hidden = scrollY < innerHeight;
+  }
+  addEventListener("scroll", onScroll, { passive: true });
+  addEventListener("resize", onScroll);
+  onScroll();
+  toTop.addEventListener("click", () => scrollTo({ top: 0 }));
+
+  document.querySelectorAll(".pan").forEach(pan => {
+    const stage = pan.querySelector(".pan-stage");
+    let x = 0, y = 0, s = 0.85, drag = null;
+    const apply = () => { stage.style.transform = `translate(${x}px, ${y}px) scale(${s})`; };
+    const zoom = (f, cx = pan.clientWidth / 2, cy = pan.clientHeight / 2) => {
+      const ns = Math.min(2.5, Math.max(0.25, s * f));
+      x = cx - (cx - x) * ns / s; y = cy - (cy - y) * ns / s; s = ns; apply();
+    };
+    const fit = () => {
+      const svg = stage.querySelector("svg");
+      s = Math.min(pan.clientWidth / svg.width.baseVal.value, pan.clientHeight / svg.height.baseVal.value);
+      x = (pan.clientWidth - svg.width.baseVal.value * s) / 2; y = 0; apply();
+    };
+    pan.addEventListener("pointerdown", e => {
+      if (e.target.closest("button")) return;
+      drag = { px: e.clientX - x, py: e.clientY - y }; pan.setPointerCapture(e.pointerId);
+      pan.querySelector(".pan-hint")?.remove();
+    });
+    pan.addEventListener("pointermove", e => {
+      if (!drag) return; x = e.clientX - drag.px; y = e.clientY - drag.py; apply();
+    });
+    pan.addEventListener("pointerup", () => { drag = null; });
+    pan.addEventListener("wheel", e => {
+      if (!e.ctrlKey && !e.metaKey) return;
+      e.preventDefault();
+      const r = pan.getBoundingClientRect();
+      zoom(e.deltaY < 0 ? 1.1 : 1 / 1.1, e.clientX - r.left, e.clientY - r.top);
+    }, { passive: false });
+    pan.addEventListener("keydown", e => {
+      const k = { ArrowLeft: [40, 0], ArrowRight: [-40, 0], ArrowUp: [0, 40], ArrowDown: [0, -40] }[e.key];
+      if (k) { e.preventDefault(); x += k[0]; y += k[1]; apply(); }
+      if (e.key === "+" || e.key === "=") zoom(1.2);
+      if (e.key === "-") zoom(1 / 1.2);
+    });
+    const ui = document.createElement("div");
+    ui.className = "pan-ui";
+    ui.innerHTML = '<button type="button" aria-label="Przybliż">+</button><button type="button" aria-label="Oddal">−</button><button type="button" aria-label="Pokaż całość">⤢</button>';
+    const [bIn, bOut, bFit] = ui.querySelectorAll("button");
+    bIn.onclick = () => zoom(1.2); bOut.onclick = () => zoom(1 / 1.2); bFit.onclick = fit;
+    const hint = document.createElement("div");
+    hint.className = "pan-hint"; hint.textContent = "przeciągnij, aby przesuwać";
+    pan.append(ui, hint);
+    x = 16; y = 16; apply();
+  });
+
+  const RANK = { "O(1)": 1, "O(1)*": 1.2, "O(1) śr.": 1.4, "O(1)†": 1.1, "O(log n)": 2, "O(n)": 3, "—": 99 };
+  const key = t => {
+    t = t.trim();
+    if (t in RANK) return RANK[t];
+    if (t.includes("★")) return -(t.match(/★/g).length);
+    return t.toLowerCase();
+  };
+  document.querySelectorAll(".sortable table").forEach(table => {
+    const tbody = table.tBodies[0];
+    table.querySelectorAll("td").forEach(td => {
+      if (td.textContent.includes("★")) td.classList.add("stars");
+    });
+    table.querySelectorAll("th").forEach((th, col) => {
+      th.tabIndex = 0;
+      const sort = () => {
+        const asc = th.getAttribute("aria-sort") !== "ascending";
+        table.querySelectorAll("th").forEach(h => h.removeAttribute("aria-sort"));
+        th.setAttribute("aria-sort", asc ? "ascending" : "descending");
+        const rows = [...tbody.rows].sort((a, b) => {
+          const x = key(a.cells[col].textContent), y = key(b.cells[col].textContent);
+          const c = typeof x === "number" && typeof y === "number" ? x - y : String(x).localeCompare(String(y), "pl");
+          return asc ? c : -c;
+        });
+        tbody.append(...rows);
+      };
+      th.addEventListener("click", sort);
+      th.addEventListener("keydown", e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); sort(); } });
+    });
+  });
+
+  const links = new Map([...document.querySelectorAll("#TOC a")].map(a => [decodeURIComponent(a.hash.slice(1)), a]));
+  const obs = new IntersectionObserver(entries => {
+    for (const e of entries) {
+      if (!e.isIntersecting) continue;
+      links.forEach(a => a.classList.remove("active"));
+      links.get(e.target.id)?.classList.add("active");
+    }
+  }, { rootMargin: "0px 0px -75% 0px" });
+  main.querySelectorAll("h1[id], h2[id]").forEach(h => obs.observe(h));
+})();
+</script>
+</body>
+</html>
